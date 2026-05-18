@@ -1,0 +1,470 @@
+.appShell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  background: #eef2f7;
+  color: #14213d;
+}
+
+.sideNav {
+  background: #101828;
+  color: #f8fafc;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.brandBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+
+.navList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+}
+
+.navButton {
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: rgba(148, 163, 184, 0.08);
+  color: inherit;
+  text-align: left;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.navButton.isActive {
+  border-color: rgba(191, 219, 254, 0.36);
+  background: rgba(29, 78, 216, 0.22);
+}
+
+.navButton strong {
+  font-size: 14px;
+}
+
+.navButton span {
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+.contentPane {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.topBar,
+.authCard,
+.panel,
+.metricCard,
+.settingCard {
+  background: #ffffff;
+  border: 1px solid #dbe3ee;
+  border-radius: 8px;
+}
+
+.topBar {
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.userMeta {
+  text-align: right;
+  font-size: 14px;
+  color: #475467;
+}
+
+.metricsGrid,
+.summaryGrid,
+.workspaceGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.contentWorkspace {
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+  gap: 16px;
+}
+
+.metricsGrid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.metricCard {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.metricCard span {
+  font-size: 13px;
+  color: #667085;
+}
+
+.metricCard strong {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.panel {
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.authWrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #0f172a 0%, #1d2939 100%);
+  padding: 24px;
+}
+
+.authCard {
+  width: min(420px, 100%);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.authForm,
+.stackForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field span,
+.field label {
+  font-size: 14px;
+  color: #344054;
+}
+
+.field input,
+.field select,
+.field textarea,
+.filterGrid input,
+.filterGrid select,
+.uploadForm input,
+.workflowComment,
+.settingCard textarea {
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 14px;
+  width: 100%;
+  resize: vertical;
+}
+
+.field input:focus,
+.field textarea:focus,
+.filterGrid input:focus,
+.filterGrid select:focus,
+.uploadForm input:focus,
+.workflowComment:focus,
+.settingCard textarea:focus {
+  outline: 2px solid #98a2b3;
+  outline-offset: 1px;
+}
+
+.checkboxField {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #344054;
+}
+
+.primaryButton,
+.secondaryButton,
+.dangerButton {
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.primaryButton {
+  background: #1d4ed8;
+  color: #fff;
+}
+
+.secondaryButton {
+  background: #f2f4f7;
+  color: #344054;
+}
+
+.dangerButton,
+.dangerLink {
+  color: #b42318;
+}
+
+.dangerButton {
+  background: #fef3f2;
+}
+
+.errorText,
+.bannerError {
+  color: #b42318;
+  font-size: 14px;
+}
+
+.bannerError {
+  padding: 12px 16px;
+  background: #fef3f2;
+  border: 1px solid #fecdca;
+  border-radius: 8px;
+}
+
+.hintText,
+.smallMuted {
+  color: #667085;
+  font-size: 13px;
+}
+
+.smallMuted {
+  font-size: 12px;
+}
+
+.permissionList,
+.statList,
+.checkboxGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.permissionChip {
+  background: #f2f4f7;
+  color: #344054;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.recordList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.recordCard {
+  width: 100%;
+  border: 1px solid #dbe3ee;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: inherit;
+  text-align: left;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.recordCard.isSelected {
+  border-color: #1d4ed8;
+  background: #eff6ff;
+}
+
+.modelGroup {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.modelColumn,
+.modelList,
+.metadataGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modelCard {
+  border: 1px solid #dbe3ee;
+  border-radius: 8px;
+  padding: 12px 14px;
+  background: #f8fafc;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.modelCard.isSelected {
+  border-color: #1d4ed8;
+  background: #eff6ff;
+}
+
+.staticCard {
+  cursor: default;
+}
+
+.recordActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filterGrid,
+.doubleGrid,
+.settingsGrid,
+.uploadForm {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.settingsGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.settingCard {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.settingCard header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.settingCard p {
+  margin: 0;
+  color: #667085;
+  font-size: 13px;
+}
+
+.selectionGroup,
+.workflowPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.historyList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.historyCard {
+  border: 1px solid #e4e7ec;
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: #f8fafc;
+}
+
+.historyCard p {
+  margin: 0;
+  color: #344054;
+}
+
+.statusBadge {
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+@media (max-width: 1200px) {
+  .contentWorkspace,
+  .workspaceGrid,
+  .settingsGrid,
+  .summaryGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .metricsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .appShell {
+    grid-template-columns: 1fr;
+  }
+
+  .filterGrid,
+  .doubleGrid,
+  .uploadForm {
+    grid-template-columns: 1fr;
+  }
+
+  .modelGroup {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .contentPane,
+  .sideNav {
+    padding: 20px;
+  }
+
+  .topBar {
+    flex-direction: column;
+  }
+
+  .metricsGrid {
+    grid-template-columns: 1fr;
+  }
+}

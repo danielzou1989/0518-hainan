@@ -1,0 +1,224 @@
+.page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #101828;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid #e4e7ec;
+}
+
+.headerInner,
+.hero,
+.strip,
+.section {
+  width: min(1160px, calc(100vw - 32px));
+  margin: 0 auto;
+}
+
+.headerInner {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brandBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 11px;
+  color: #475467;
+}
+
+.brandTitle {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.nav a {
+  color: #344054;
+  font-size: 14px;
+}
+
+.primaryLink {
+  background: #175cd3;
+  color: #fff !important;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.heroWrap {
+  padding: 56px 0 32px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+  gap: 24px;
+}
+
+.heroCard,
+.sideCard,
+.sectionCard,
+.statusCard {
+  background: #fff;
+  border: 1px solid #e4e7ec;
+  border-radius: 8px;
+}
+
+.heroCard {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.heroCard h1 {
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.05;
+}
+
+.heroCard p {
+  color: #475467;
+  font-size: 16px;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.heroActions a {
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+  border: 1px solid #d0d5dd;
+}
+
+.heroActions .primaryAction {
+  background: #175cd3;
+  color: #fff;
+  border-color: #175cd3;
+}
+
+.sideCard {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.statusGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.statusCard {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.statusCard strong {
+  font-size: 24px;
+}
+
+.strip {
+  padding-bottom: 20px;
+}
+
+.stripGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.section {
+  padding: 16px 0 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sectionGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.sectionCard {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectionCard h3 {
+  font-size: 20px;
+}
+
+.sectionCard p,
+.statusCard span {
+  color: #475467;
+}
+
+.sectionCard a {
+  width: fit-content;
+  font-size: 14px;
+  color: #175cd3;
+}
+
+@media (max-width: 900px) {
+  .hero,
+  .sectionGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .stripGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .headerInner {
+    align-items: flex-start;
+    padding: 14px 0;
+    flex-direction: column;
+  }
+
+  .heroWrap {
+    padding-top: 28px;
+  }
+
+  .heroCard,
+  .sideCard {
+    padding: 22px;
+  }
+
+  .stripGrid,
+  .statusGrid {
+    grid-template-columns: 1fr;
+  }
+}

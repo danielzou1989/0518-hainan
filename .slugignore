@@ -1,0 +1,11 @@
+node_modules
+apps/*/node_modules
+.next/cache
+apps/*/.next/cache
+dist
+apps/*/dist
+.codex
+.codex-artifacts
+remix_-海南自贸港企业出海综合服务平台
+*.png
+*.xltx

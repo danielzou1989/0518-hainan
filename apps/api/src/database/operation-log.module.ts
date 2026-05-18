@@ -1,0 +1,12 @@
+import { Module } from '@nestjs/common';
+import { TypeOrmModule } from '@nestjs/typeorm';
+
+import { OperationLogEntity } from './entities/operation-log.entity';
+import { OperationLogService } from './operation-log.service';
+
+@Module({
+  imports: [TypeOrmModule.forFeature([OperationLogEntity])],
+  providers: [OperationLogService],
+  exports: [OperationLogService],
+})
+export class OperationLogModule {}

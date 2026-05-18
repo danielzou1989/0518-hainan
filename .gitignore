@@ -1,0 +1,23 @@
+.DS_Store
+node_modules
+dist
+coverage
+.env
+.env.production
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.next
+vite.config.ts.timestamp-*
+*.log
+apps/api/data
+.codex/
+.codex-artifacts/
+remix_-*/
+*.xltx
+portal-reference-clone-home.png
+
+# Local duplicate files created by Finder/editor copies.
+**/* 2.*
+**/* 3.*

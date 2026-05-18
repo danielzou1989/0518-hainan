@@ -1,0 +1,32 @@
+{
+  "name": "sanya-outbound-service-platform",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present && node scripts/prune-deploy-output.mjs",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "seed:staging": "npm run seed:staging --workspace @sanya/api",
+    "dev:portal": "npm run dev --workspace @sanya/portal",
+    "dev:admin": "npm run dev --workspace @sanya/admin",
+    "dev:api": "npm run start:dev --workspace @sanya/api",
+    "deploy:local": "bash scripts/deploy-local.sh",
+    "format": "prettier --check ."
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "jsdom": "^27.2.0",
+    "prettier": "^3.6.2",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=24.0.0",
+    "npm": ">=11.0.0"
+  }
+}

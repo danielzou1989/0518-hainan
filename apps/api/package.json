@@ -1,0 +1,44 @@
+{
+  "name": "@sanya/api",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "NODE_PATH=./node_modules node dist/main.js",
+    "start:dev": "NODE_PATH=./node_modules ts-node --project tsconfig.json src/main.ts",
+    "lint": "eslint \"src/**/*.ts\"",
+    "typecheck": "tsc -p tsconfig.build.json --noEmit",
+    "test": "vitest run --config vitest.config.ts",
+    "migration:generate": "NODE_PATH=./node_modules node -r ts-node/register ../../node_modules/typeorm/cli.js -d src/database/data-source.ts migration:generate src/database/migrations/auto",
+    "migration:run": "NODE_PATH=./node_modules node -r ts-node/register ../../node_modules/typeorm/cli.js -d src/database/data-source.ts migration:run",
+    "migration:revert": "NODE_PATH=./node_modules node -r ts-node/register ../../node_modules/typeorm/cli.js -d src/database/data-source.ts migration:revert",
+    "seed:staging": "NODE_PATH=./node_modules ts-node --project tsconfig.json src/scripts/seed-staging.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.935.0",
+    "@nestjs/common": "^11.1.9",
+    "@nestjs/config": "^4.0.2",
+    "@nestjs/core": "^11.1.9",
+    "@nestjs/platform-express": "^11.1.9",
+    "@nestjs/typeorm": "^11.0.0",
+    "nestjs-pino": "^4.4.1",
+    "pg": "^8.16.3",
+    "pino": "^10.1.0",
+    "pino-http": "^11.0.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "typeorm": "^0.3.27",
+    "uuid": "^13.0.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@typescript-eslint/eslint-plugin": "^8.59.1",
+    "@typescript-eslint/parser": "^8.59.1",
+    "eslint": "^9.39.1",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typeorm-ts-node-commonjs": "^0.3.20",
+    "typescript": "^5.9.3"
+  }
+}
